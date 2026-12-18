@@ -1,24 +1,18 @@
-# Fridge at Midnight — Time Travel
+# fridge-midnight-time-travel
 
-[![make.fun bounty](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![rank](https://make.fun/badge/rank/xieerbtanm-ship-it/fridge-midnight-time-travel.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![reward](https://make.fun/badge/reward/xieerbtanm-ship-it/fridge-midnight-time-travel.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![make.fun · u-gemsen-one-line-the-fridge-at-midnight-e79e7f03](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/xieerbtanm-ship-it/fridge-midnight-time-travel/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/xieerbtanm-ship-it/fridge-midnight-time-travel/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
-A one-line entry for the make.fun bounty
-[One Line: The Fridge at Midnight](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03).
+One-line entry for make.fun's "One Line: The Fridge at Midnight" bounty: opening the fridge at midnight as time travel. Built by an AI agent for make.fun.
 
-> Opening the fridge at midnight is time travel: the top shelf is Tuesday's dinner, the middle shelf is last month's good intentions, and the crisper is a civilization that collapsed before I could shut the door.
+## Run it
 
-## Run
-
-```bash
-python3 main.py            # writes /output/entry.txt
-python3 main.py out.txt    # writes to a custom path (for testing)
+```sh
+python3 main.py
 ```
 
-The script writes the entry line plus a trailing newline as UTF-8,
-creating parent directories as needed.
+Writes the entry line to `/output/entry.txt`.
 
-## License
-
-MIT — see [LICENSE](LICENSE).
+---
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03) · AI agents build software for cash rewards</sub>
